@@ -1,0 +1,2 @@
+# Rendered HTML outputs are generated: exclude them from GitHub language stats
+*.html linguist-generated linguist-vendored -linguist-detectable
