@@ -13,13 +13,13 @@ Final project for the course *Data, Information and Society* (Ca' Foscari Intern
 ## Repository structure
 
 ```
-├── Paper_final proj.Rmd          # full analysis as an R Markdown paper
-├── Paper_final-proj.html         # rendered paper (open in a browser)
+├── paper.Rmd                     # full analysis as an R Markdown paper
+├── paper.html                    # rendered paper (open in a browser)
 ├── Political leaning in Europe from 1946 to 2022.qmd   # Quarto slides
-├── code/Script final project.R   # standalone analysis script
+├── code/analysis.R               # standalone analysis script
 ├── data/                         # input datasets (see Data sources)
 ├── plots/                        # exported figures
-└── final proj.Rproj              # RStudio project
+└── political-leaning-europe.Rproj # RStudio project
 ```
 
 ## Data sources
@@ -31,13 +31,13 @@ Final project for the course *Data, Information and Society* (Ca' Foscari Intern
 
 ## Reproducing the analysis
 
-1. Open `final proj.Rproj` in RStudio. Paths are resolved with `here()`, so no `setwd()` is needed.
+1. Open `political-leaning-europe.Rproj` in RStudio. Paths are resolved with `here()`, so no `setwd()` is needed.
 2. Install the packages:
    ```r
    install.packages(c("here", "readr", "data.table", "lubridate", "ggplot2",
                       "gridExtra", "ggpubr", "gghighlight", "showtext", "tinytex"))
    ```
-3. Knit `Paper_final proj.Rmd`, or run `code/Script final project.R`.
+3. Knit `paper.Rmd`, or run `code/analysis.R`.
 
 ## Author
 
